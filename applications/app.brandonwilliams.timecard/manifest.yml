@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bmwilliamsca/busybar-timecard.git
-    commit_sha: e5cea7cc3d8cc475c74d57a449e876a0c8a36aa2
+    commit_sha: 885c20addb00585010280b4508d6cf2e5aacd5dd
 category: productivity
 short_description: Clock in, track breaks, toggle meeting mode, and watch your workday fill up.
 description: |-
