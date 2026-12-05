@@ -36,5 +36,8 @@ changelog: |-
   - Customizable shift length, display defaults, and colors for every state
 screenshots:
   - screenshots/front-1.png
+  - screenshots/front-2.png
+  - Screenshot 2026-12-03 083959.png
 back_screenshots:
   - screenshots/back-1.png
+  - screenshots/back-2.png
