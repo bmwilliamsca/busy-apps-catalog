@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bmwilliamsca/busybar-sub-seeker.git
-    commit_sha: 87c16c69bed7eca4a19a6265ee3ce1a33c18eb16
+    commit_sha: 537702160da548c7ee0f57afcbb4ae6ff9d724c0
 category: games
 short_description: Pilot a pixel submarine through tight caverns with the wheel, dodging hazards to beat your high score.
 description: |-
