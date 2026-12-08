@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bmwilliamsca/tank-bar.git
-    commit_sha: a6bd0cb602bd539a35bf73a3e8b5ba2f9aeeef02
+    commit_sha: cbddf1245c9f0dc983011c06585f2d6cdc6f15b1
 category: games
 short_description: Best-of-3 tank artillery game with 9 weapons and wind
 description: Best-of-3 turn-based artillery duel for the BUSY Bar 72x16 front display. Aim with the rotary wheel, sweep power with OK, and fire 9 distinct weapons (Shell, Big, Dirt, Sniper, Nuke, Scatter, Bouncer, Digger, and Roller) across procedural terrain with dynamic wind, supply crates, VS CPU (Easy, Normal, Hard), and VS 2 Player modes.
@@ -10,5 +10,9 @@ changelog: "Initial release (v0.1.0): 9 weapons, destructible terrain, wind phys
 screenshots:
   - screenshots/front-20.png
   - screenshots/front-19.png
+  - screenshots/front-23.png
+  - screenshots/front-24.png
 back_screenshots:
   - screenshots/back-1.png
+  - screenshots/back-2.png
+  - screenshots/back-3.png
